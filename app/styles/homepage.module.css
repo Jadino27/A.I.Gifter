@@ -1,0 +1,282 @@
+.searchBar
+{
+    box-sizing: border-box; 
+    background-color: rgb(255, 252, 253);
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    position: relative;
+    border: 5px;
+    padding: 5px;
+    margin: 5px;
+    min-width: 150px;
+}
+
+.searchButton
+{
+    float: left;
+    padding: 0px;
+    margin: 5px;
+    border: 0px;
+    background-color: #0070f3;
+    border-radius: 8px;
+}
+
+.searchButton:hover
+{
+    background-color: #0056b3;
+}
+
+.homepage
+{
+  padding: 10px 20px;
+  border-radius: 8px;
+  width: 100%;
+  float: left;
+  background-color: rgba(255, 252, 253, 0.192);
+  margin: 5px 0;
+}
+
+.searchResults
+{
+  border-radius: 8px;
+  float: left;
+  background-color: rgb(255, 252, 253);
+}
+
+.resultDiv
+{
+    padding: 5px;
+    margin: 5px 0;
+    width: 100%;
+    overflow: hidden;
+    float: left;
+    background-color: rgb(228, 228, 228);
+    border-radius: 8px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+.resultDiv h3
+{
+    float: left;
+    background-color:rgb(255, 252, 253);
+    overflow: hidden;
+    border-radius: 8px;
+    padding: 5px;
+    font-size: 17px;
+}
+
+.resultDiv img
+{
+    float: left;
+    background-color: rgb(255, 252, 253);
+    overflow: hidden;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.resultDiv p
+{
+    float: left;
+    width: 100%;
+    background-color: rgb(255, 252, 253);
+    overflow-y: scroll;
+    overflow-x: hidden;
+    border-radius: 8px;
+    padding: 5px 5px;
+}
+
+.resultDiv a
+{
+    float: left;
+    width: calc(50% - 10px);
+    background-color: rgb(255, 252, 253);
+    overflow: hidden;
+    height: 30px;
+    border-radius: 8px;
+    padding: 0px;
+    margin: 5px 5px;
+    text-align: center;
+    font-size: 19px;
+}
+
+.search
+{
+    position: fixed;
+    bottom: 30px;
+    left: 0px;
+    float: left;
+    background-color: rgb(228, 228, 228);
+    border-radius: 8px;
+    padding: 5px;
+    border: 3px solid rgb(134, 134, 134);
+    min-width: 320px;
+}
+
+.container
+{
+    height: 80vh;
+    width: 100%;
+    float: left;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    overflow-y: scroll;
+    overflow-x: hidden;
+    background-color: rgb(236, 235, 228);
+    border-radius: 8px;
+}
+
+.container h1
+{
+    float: left;
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.carousel
+{
+    float: left;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -1;
+}
+
+.carouselOverlay
+{
+    float: left;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 0;
+}
+
+.carouselContainer
+{
+    float: left;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height:auto;
+    z-index: -1;
+    overflow: hidden;
+}
+
+@media screen and (min-width: 1000px){ /* for the bigger screens */
+
+    .resultDiv img
+    {
+        width: 200px;
+        height: 200px;
+        margin: 5px 5px 5px 0;
+    }
+    
+    .resultDiv h3
+    {
+        height: 200px;
+        width:  calc(max((100% - 210px), 0px));
+        margin: 5px 0px 5px 5px;
+    }
+
+
+    .searchBar 
+    {
+        width: calc(100% - 130px);
+        height: 50px;
+    }
+
+    .search
+    {
+        width: 900px;
+        margin: 5px calc((100% - 900px)/2);
+    }
+
+    .resultDiv p
+    {
+        max-height: 210px;
+    }
+
+    .resultDiv
+    {
+        max-height: 610px;
+    }
+
+    .searchButton 
+    {
+        width: 50px;
+        height: 50px;
+    }
+
+    .searchResults
+    {
+        padding: 5px;
+        margin: 0px calc(max((100% - 1000px)/2,0px));
+        width: 100%;
+        max-width: 1000px;
+    }
+}
+
+@media screen and (max-width: 1000px){ /* for the smaller screens */
+
+    .resultDiv img
+    {
+        width: 150px;
+        height: 150px;
+        margin: 5px 5px 5px 0;
+    }
+
+    .resultDiv h3
+    {
+        height: 150px;
+        width: calc(100% - 160px);
+        margin: 5px 0px 5px 5px;
+    }
+
+    .searchBar 
+    {
+        width: calc(100% - 110px);
+        height: 40px;
+    }
+
+    .search
+    {
+        width: calc(100% - 60px);
+        margin: 5px 30px;
+    }
+
+    .resultDiv p
+    {
+        max-height: 160px;
+    }
+
+    .resultDiv
+    {
+        max-height: 420px;
+    }
+
+    .searchButton 
+    {
+        width: 40px;
+        height: 40px;
+    }
+
+    .searchResults
+    {
+        padding: 5px;
+        margin: 0px 0;
+        width: 100%;
+    }
+}

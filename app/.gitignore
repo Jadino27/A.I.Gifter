@@ -1,0 +1,10 @@
+.next/
+.env
+AIGifter.AdCampaign.json 
+AIGifter.AdvertisedProduct.json 
+AIGifter.GiftReservation.json 
+AIGifter.Invoice.json 
+AIGifter.ProductCategory.json 
+AIGifter.Products.json 
+AIGifter.RegisteredUser.json 
+AIGifter.Wishlist.json

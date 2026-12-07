@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+__pycache__/
+.env
+.env.local
+.DS_Store
+# database dumps
+AIGifter.*.json
+active_listings.csv
+allTags.txt

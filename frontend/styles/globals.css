@@ -1,0 +1,84 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Reset di base per garantire coerenza tra i diversi browser */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* Rimuove i margini di default per tutti gli elementi */
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+/* Imposta stili di base per il corpo del documento */
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  text-align: left;
+  background-color: #f7fafc; /* Colore di sfondo chiaro */
+  color: #333; /* Colore del testo scuro per un buon contrasto */
+}
+
+/* Stili per i link */
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Utilizzo di Flexbox per il layout del header */
+header {
+  width: 100%;
+  background: #ffffff;
+  box-shadow: 0 2px 4px 0 rgba(0,0,0,0.1);
+}
+
+/* Stili per il contenitore principale */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Stili di base per la tabella */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+th {
+  color: #0070f3;
+}
+
+/* Stili per il bottone */
+button {
+  padding: 0.5rem 1rem;
+  color: white;
+  background-color: #0070f3;
+  border: none;
+  border-radius: 0.375rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Stili per i form di input */
+input, button, select, textarea {
+  font-size: 100%;
+  margin: 0;
+}

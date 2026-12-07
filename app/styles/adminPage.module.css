@@ -1,0 +1,78 @@
+/* AdminPage.module.css */
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    padding: 1rem;
+}
+
+.heading {
+    font-size: 1.25rem; /* equivalent to text-xl in Tailwind */
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.button {
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    color: white;
+}
+
+.buttonLoad {
+    background-color: #38a169; /* green-500 */
+}
+
+.buttonLoad:hover {
+    background-color: #2f855a; /* green-700 */
+}
+
+.buttonAnalytics {
+    background-color: #4299e1; /* blue-500 */
+}
+
+.buttonAnalytics:hover {
+    background-color: #3182ce; /* blue-700 */
+}
+
+.errorMessage {
+    color: #f56565; /* red-500 */
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tableHeader {
+    background-color: #f7fafc; /* gray-50 */
+}
+
+.tableHeaderCell {
+    padding: 0.75rem 1.5rem;
+    text-align: left;
+    font-size: 0.75rem;
+    font-weight: medium;
+    color: #a0aec0; /* gray-500 */
+    text-transform: uppercase;
+}
+
+.tableRow {
+    background-color: white;
+}
+
+.tableRow:hover {
+    background-color: #edf2f7; /* gray-100 */
+}
+
+.tableCell {
+    padding: 0.75rem 1.5rem;
+    white-space: nowrap;
+}
+
+.link {
+    color: #4299e1; /* blue-500 */
+}
+
+.link:hover {
+    color: #2b6cb0; /* blue-800 */
+}

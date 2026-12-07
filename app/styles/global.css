@@ -1,0 +1,243 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Reset di base per garantire coerenza tra i diversi browser */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  scrollbar-width:thin;
+  scrollbar-color: gray lightgray;
+}
+
+/* Works on Chrome, Edge, and Safari */
+*::-webkit-scrollbar {
+  width: 12px;
+}
+
+*::-webkit-scrollbar-track {
+  background: lightgray;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: gray;
+  border-radius: 20px;
+  border: 3px solid lightgray;
+}
+
+/* Rimuove i margini di default per tutti gli elementi */
+body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+/* Imposta stili di base per il corpo del documento */
+body {
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  text-align: left;
+  background-color: rgb(0, 0, 17);
+  color: #333; /* Colore del testo scuro per un buon contrasto */
+}
+
+.welcome-msg
+{
+  font-size: 15px;
+  font-weight: 500;
+  color: #000000;
+  text-align: center;
+  margin: 0;
+  padding: 10px 0;
+  float: left;
+  width: calc(100% - 80px);
+  height: 40px;
+}
+
+/* Stili per i link */
+a {
+  color: #0070f3;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Stili per il contenitore principale */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Stili di base per la tabella */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 0.5rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+th {
+  color: #0070f3;
+}
+
+/* Stili per il bottone */
+.button {
+  padding: 3px 6px;
+  width: 70px;
+  float: left;
+  color: white;
+  background-color: #0070f3;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* Stili per i form di input */
+input, button, select, textarea {
+  font-size: 16px;
+  margin: 0;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(16px, 1.5vw, 18px); /* Responsive font size */
+}
+
+body {
+  font-family: 'Roboto', sans-serif; /* Specific font family */
+  padding: 5px;
+  line-height: 1.6;
+  height: max-content;
+  width: 100%;
+  min-width: 380px;
+  float: left;
+  overflow-x: hidden;
+}
+
+.site-footer {
+  margin-top: 1rem;
+  border-top: 1px dotted #adadad;
+  text-align: center;
+  color: #999;
+  font-size: 0.875rem; /* Slightly larger font size for footer */
+  float: left;
+}
+
+.header
+{
+  justify-content: space-between;
+  padding: 10px 20px;
+  background: #f0f0f0;
+  float: left;
+  width: 100%;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.header-auth
+{
+  float: left;
+  width: 100%;
+}
+
+.header-nav
+{
+  width: 100%;
+}
+
+.header-nav ul {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  list-style: none;
+}
+
+.header-nav a {
+  color: #a7a7a7;
+  margin-right: 10px;
+  font-size: 0.9rem;
+}
+
+.header-nav a.active {
+  color: #222;
+}
+
+.footer
+{
+  float: left;
+  width: 100%;
+  text-align: center;
+  padding: 20px 0;
+  background: #f0f0f0;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+#email, #password
+{
+  padding: 3px 6px;
+  color: black;
+  border: none;
+  border-radius: 8px;
+  margin: 5px;
+  cursor: text;
+}
+
+.auth-fields
+{
+  float: left;
+}
+
+.auth-buttons
+{
+  float: left;
+}
+
+@media screen and (max-width: 1000px) { /* for mobile devices */
+
+  .auth-buttons
+  {
+    width: 75px;
+  }
+  .auth-fields
+  {
+    width: calc(100% - 75px);
+  }
+
+  #email, #password
+  {
+    width: calc(100% - 10px);
+  }
+}
+
+@media screen and (min-width: 1000px) { /* for desktop devices */
+
+  .auth-buttons
+  {
+    width: 200px;
+  }
+  .auth-fields
+  {
+    width: 620px;
+  }
+
+  #email, #password
+  {
+    width: 300px;
+  }
+}
